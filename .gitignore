@@ -1,0 +1,12 @@
+# Scratch workspace for one-off skill runs (proposal rebuilds, rendered artifacts, etc.)
+work/
+
+# Dependencies / build artifacts
+node_modules/
+dist/
+build/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
