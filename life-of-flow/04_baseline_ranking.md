@@ -36,7 +36,28 @@ enrich." This is the single biggest thing to fix before the next Rank & Recommen
 | 1 | Courtney Johnson | 72 | Macro (500k+) | 2 | 5 | Adjacent | Off-core; reach outlier |
 | 2 | Leigh Erin Connealy, MD | 65 | Macro (IG 555k) | 3 | 3 | Adjacent | Integrative MD; clinical-ish hook |
 | 3 | Dutch Rojas | 62 | Mid (60k Substack) | 4 | 4 | MedTech/Entrep. | **Highest-reach on-topic guest** |
-| 4 | Amy Sandler | 46 | Mid (est.) | 2 | 3 | Adjacent | Reach via brand; personal unverified |
+| 4 | **David G. Armstrong, DPM** | 61 | Mid (X 11.8k) | 5 | 3 | Vascular/MedEd | **Highest-reach pure-clinical on-topic guest** |
+| 5 | Anahita Dua, MD | 50 | Micro (X 6.4k) | 5 | 3 | Vascular | Prominent academic, Micro personal reach |
+| 5 | Eric Secemsky, MD | 50 | Micro (X 4.6k) | 5 | 3 | Endovascular | "Vascular Twitter" name, still Micro |
+| 6 | Amy Sandler | 46 | Mid (est.) | 2 | 3 | Adjacent | Reach via brand; personal unverified |
+
+### Enrichment results (2026-06-03) — priority on-topic list
+
+Measured the priority on-topic names. **The "one rung up" guesses did not hold** — confirming the gap is real:
+
+| Guest | Verified | Tier | Verdict |
+|---|---|---|---|
+| David Armstrong (@DGArmstrong) | 11.8k X (+IG/YouTube) | Mid | Highest on-topic clinician; still only low-Mid |
+| Anahita Dua (@AnahitaDua) | 6,383 X | Micro | Below current |
+| Eric Secemsky (@EricSecemskyMD) | 4,646 X | Micro | Below current |
+| Sabeen Dhand (@thebeenx / @SDhandMD) | counts gated | **unverified** | Only remaining on-topic Macro *maybe* — pull IG directly |
+| William Cohn | media/TEDMED only | Micro (personal) | Authority+story, not audience |
+| Jill Sommerset | niche, no public count | Micro | Engaged niche, small |
+
+**Takeaway:** every prominent on-topic clinician measured lands Micro–Mid on *personal* social
+(Secemsky 4.6k, Dua 6.4k, Armstrong 11.8k). The show has **never** hosted an on-topic Macro guest.
+So "one rung up" is a true open target. **Sabeen Dhand is the single unverified exception** — if his
+IG is six figures, he's a warm, already-recorded path to the next rung; measure him first.
 
 ## The rung (conclusion)
 
@@ -49,18 +70,12 @@ enrich." This is the single biggest thing to fix before the next Rank & Recommen
 3. **"One rung up" = a core-fit (Fit 4–5) guest at Macro (100k–1M) reach.** That is the next target:
    credibility the audience already wants *plus* a reach step-up.
 
-## Priority enrichment (likely already "one rung up" — measure these first)
+## Remaining enrichment targets (not yet measured)
 
-These recorded guests are plausibly Macro/Mid *and* on-topic — pulling their real numbers could
-reveal the show has already hosted "one-rung-up" guests (warm paths!):
+The first priority sweep is done (see results above). Still worth pulling before the next Rank run:
 
-- **Dr. David G. Armstrong (DPM PhD)** — global limb-preservation leader, very active publicly.
-- **Dr. Sabeen Dhand** — IR with large Instagram / BackTable presence.
-- **Dr. Eric Secemsky** — prominent on "vascular Twitter"/X.
-- **Dr. Anahita Dua** — high-visibility MGH/Harvard vascular surgeon.
-- **Dr. William "Billy" Cohn** — BiVACOR artificial-heart inventor, TED-level visibility.
-- **Jill Sommerset (RVT)** — vascular-ultrasound educator with engaged niche following.
-- **Scott Nelson (FastWave/Medsider)** — medtech-media operator; cross-promo value.
+- **Dr. Sabeen Dhand** — IG @thebeenx counts gated; the one plausible on-topic Macro. Measure first.
+- **Scott Nelson (FastWave/Medsider)** — medtech-media operator; podcast cross-promo value.
 - **Austin Hankwitz** — large finance-creator reach, but off-topic (a second Sexton-style outlier).
 
 ## Next actions
